@@ -17,9 +17,12 @@ const App = () => {
 
   if (userData.length > 0){
     printUserData = userData.map(function(elems, idx){
-      return <div className="img-wrapper [&>img]:w-56 [&>img]:h-56 flex">
-        <img className='rounded' src={elems.download_url} alt="img Here" />
-      </div>;
+      return <div className="mai-wrapper">
+        <div className="img-wrapper [&>img]:w-56 [&>img]:h-56 flex overflow-hidden">
+        <img className='rounded h-full w-full' src={elems.download_url} alt="img Here" />
+      </div>
+      <div className="text-white capitalize text-center pt-3 mb-4">{elems.author}</div>
+      </div>
       
     })
   }
